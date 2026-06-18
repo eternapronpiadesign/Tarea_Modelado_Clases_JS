@@ -54,11 +54,12 @@ class TaxiExpress extends TaxiParticular {
  */
 class TaxiPremium extends TaxiParticular {
   constructor(conductor, modeloAuto, extras) {
+    super(conductor, modeloAuto);
+
     this.categoria = "Premium";
-    this.extras = extras; 
+    this.extras = extras;
   }
 }
-
 /**
  * TAXI CARGO
  * Hereda de Taxi. Destinado a carga.
@@ -69,4 +70,13 @@ class TaxiCargo extends Taxi {
     this.capacidadKilos = capacidadKilos;
     this.uso = "Carga";
   }
+  const taxi1 = new TaxiTradicional("Pedro");
+const taxi2 = new TaxiExpress("Juan", "Toyota Yaris");
+const taxi3 = new TaxiPremium("María", "Mercedes Benz", "WiFi");
+const taxi4 = new TaxiCargo("Luis", 800);
+
+console.log(taxi1);
+console.log(taxi2);
+console.log(taxi3);
+console.log(taxi4);
 }

@@ -15,7 +15,7 @@ class ProductoSony {
    * Esto lanzará un ReferenceError: precio is not defined cuando se ejecute el método.
    */
   mostrarInformacion() {
-    console.log(`[${this.categoria}] ${this.nombre} | Modelo: ${this.modelo} | Precio: $${precio}`);
+    console.log(`[${this.categoria}] ${this.nombre} | Modelo: ${this.modelo} | Precio: $${this.precio};
   }
 }
 
@@ -43,4 +43,31 @@ class Consola extends ProductoSony {
     super(nombre, modelo, precio, "Consolas");
     this.almacenamiento = almacenamiento;
   }
+
+  const tvSony = new Televisor(
+  "Bravia 4K",
+  "XR55",
+  799990,
+  55,
+  "4K"
+);
+
+const camaraSony = new Camara(
+  "Alpha",
+  "A7 IV",
+  2499990,
+  33,
+  "FE"
+);
+
+const playStation = new Consola(
+  "PlayStation 5",
+  "PS5 Slim",
+  599990,
+  "1TB"
+);
+
+tvSony.mostrarInformacion();
+camaraSony.mostrarInformacion();
+playStation.mostrarInformacion();
 }
